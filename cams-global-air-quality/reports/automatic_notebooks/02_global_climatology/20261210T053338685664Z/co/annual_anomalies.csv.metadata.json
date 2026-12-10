@@ -1,0 +1,541 @@
+{
+  "first_observed": "2020-01-01",
+  "last_observed": "2025-12-01",
+  "months_observed": 72,
+  "months_usable": 72,
+  "months_expected_between_endpoints": 72,
+  "missing_months": [],
+  "invalid_months": [],
+  "complete_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "reference_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "units": "kg kg-1",
+  "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+  "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+  "reference_policy": "All available complete calendar years; may be nonconsecutive",
+  "climatology_status": "empirical_multiyear_reference",
+  "source": "EAC4",
+  "variable": "co",
+  "bbox": null,
+  "configured_area": null,
+  "created_at": "2026-12-10T05:33:54.034031+00:00",
+  "files": [
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/01_f812e4d74935_512b0d41a3875913.nc",
+      "processed_checksum": "f63407390ae5d49096b6cdbfc1ebde6c1f9d0ec941257fcb9e3a731a29c67397",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/01/co_2020-01_f812e4d74935.grib",
+      "checksum": "9461f1c2bb4fbb7fd1b93a95e98d9457765ed2105177ff83ac2a9193463899a6",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"01\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/02_31d1e6da7f19_707d01240edf07f8.nc",
+      "processed_checksum": "13ad2c673bb8629fd71a4fcb251de5fa051d1bb2c04c4214d86694b23872d09b",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/02/co_2020-02_31d1e6da7f19.grib",
+      "checksum": "61e2de1163cc9c063096397b98fd3c05b3648d46bccc42db631e30b2ffc804f8",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"02\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/03_36d0afc76dcc_6a443f8a7c22b1fc.nc",
+      "processed_checksum": "25fe5dce6b59e680ed30ee6727b90abc0d1fa92c3e4cb79be4250bcb6e806492",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/03/co_2020-03_36d0afc76dcc.grib",
+      "checksum": "6fd42f85338f2ff493568aa887777929f968c0aea18098e422784c1481fadb82",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"03\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/04_257ecfe26584_d839e75b8e9ed3ec.nc",
+      "processed_checksum": "3097801a83d91d50a5a23e3992d1b5f55eefaf3e0d304458214027926877a4dc",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/04/co_2020-04_257ecfe26584.grib",
+      "checksum": "182b82c3f32c60b781ff4832645ad18889728d2b659c3910821ce35eabc05d57",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"04\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/05_84c5ea6c01cb_e54b2ffaa57adb12.nc",
+      "processed_checksum": "8c8dc900f48591510f38ec1a042020e0d7e028c4c3db95b4453ae7ad85160fce",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/05/co_2020-05_84c5ea6c01cb.grib",
+      "checksum": "57ded82e5fbf8c06cf885ab45a8be751cdd3cc99fca78e364a46dafae5599552",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"05\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/06_9ba8d619e405_53b0b9b15d366d10.nc",
+      "processed_checksum": "78e3b9564d13a173f888c224db21515adfd43197f00e1ffe48e4cf02eea1c1aa",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/06/co_2020-06_9ba8d619e405.grib",
+      "checksum": "a2cb91cc26b0282d02e234ab61b116dc7cd34c1694711fd3bb07a2442910a019",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"06\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/07_67f4f36f86f2_28692f98be3943bb.nc",
+      "processed_checksum": "fd6e945054cf3d95cff3ac3ccbb0eadaee645f15f67a8fae7e2be8624d4d0f0a",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/07/co_2020-07_67f4f36f86f2.grib",
+      "checksum": "a999da3d64b94ad758508ca4709057cc0e72fac0fe75c5b098a7c885b1e35af7",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"07\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/08_c7e2fafea24d_6c036fd2142830c2.nc",
+      "processed_checksum": "b9dd7beaf50e7a95d90a3253b8b42cd8b03f496c88e79bf72c72988d8cac8fdd",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/08/co_2020-08_c7e2fafea24d.grib",
+      "checksum": "c47f41c4e5b6b61445aa20b16c50936832e4e01d51684e4495a50cbc2f424862",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"08\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/09_69702467a3d0_e93daf913d2d3ddb.nc",
+      "processed_checksum": "afdaeae2cbfa2c39b487f10e3162d6294a4915ebc5bd472398bb278581227b2b",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/09/co_2020-09_69702467a3d0.grib",
+      "checksum": "7e42eba0b8e71fd709dd94caad5a0ca4fa78678f17dbcd2647554cb527b11aa2",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"09\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/10_3d73969b85d7_a72daf3905b34845.nc",
+      "processed_checksum": "3d6f534b5e0793a1c7557688fd818aab7342c5ca5a2169cbcbfd1b3c7297ba82",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/10/co_2020-10_3d73969b85d7.grib",
+      "checksum": "8c2433079db5fd59375af8a81f0b9567262375987ab8d741065137206d94f82a",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"10\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/11_7656a20e75be_066677b103639c01.nc",
+      "processed_checksum": "14a5ab3ce720004269a5bab93c0b809966bbcae1c3c2ca4b0447b328de38d3fd",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/11/co_2020-11_7656a20e75be.grib",
+      "checksum": "e6478d174430c096587904a5bd85b33bf665bed00c86d7bf2f8c43e13991401b",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"11\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2020/12_953c5935d3a0_e83d197e955f0c96.nc",
+      "processed_checksum": "dd7476dbb20a82fb92987b5d0241c27d3d2cb26bd6ef7cf98d85848baa607a4c",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2020/12/co_2020-12_953c5935d3a0.grib",
+      "checksum": "805c49b09e1125ac41fd73793ef12e74ae8f24a6bc366b84cca3fee1b6add313",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"12\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2020\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/01_da8563ad795f_bbd25edd376b9ece.nc",
+      "processed_checksum": "38335a6fb62e37fd92500b53d5d1a164a63548f1213d8f9c04ff7af32ea6ae29",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/01/co_2021-01_da8563ad795f.grib",
+      "checksum": "0eb3336d875fad9942256e261c15501f7a762fa551f8d74babe9f9822b6a3963",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"01\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/02_6ab9c4687b1f_e6d05bf79e589880.nc",
+      "processed_checksum": "01765cc4145bb9e486247955e395b271af15b5f91c5fb8dc27b7303afccc119f",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/02/co_2021-02_6ab9c4687b1f.grib",
+      "checksum": "3315fa9e117f26f1b621d3e494c41b15513135a861260ccb8d6a54136650da9b",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"02\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/03_46a2e8b04d18_d03eff81b904ae66.nc",
+      "processed_checksum": "2be9a0462a0b663062c8bfa25a3aee18597bdef7c125c06bb878a8f608ce4d3c",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/03/co_2021-03_46a2e8b04d18.grib",
+      "checksum": "5267e2d199fa92acd0d31cc5a407b2eb211ef31f639fc0d746f5873c4b43b554",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"03\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/04_753144d1496d_95ec6adcf421825f.nc",
+      "processed_checksum": "fd4ea6c2e77fa0fcc826d243ab691febe5199b386ba3f1cd03d237e172a09b5d",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/04/co_2021-04_753144d1496d.grib",
+      "checksum": "ab65bc2cf8be805dbe83254e48330a60ff5079f7908caad2d58752c6c5afbc60",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"04\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/05_4e2f7ff21372_63f386a6ccc005fa.nc",
+      "processed_checksum": "fec3ee259b8b98a494c6675335f71d29c738d0fa82d80c02f7624fc3ab0597f8",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/05/co_2021-05_4e2f7ff21372.grib",
+      "checksum": "101c0749a75c59c07aee9e47359e0d76950861ab05f1dfd7f29d8c38bbd97397",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"05\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/06_d348eb9947d7_77fe384e409b44d7.nc",
+      "processed_checksum": "935e567b1944fce3c100996e7e008670a5301f28975ffa26b2c7917c2ace9798",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/06/co_2021-06_d348eb9947d7.grib",
+      "checksum": "7d1eaaa79280778951e29fb413a4b3628b1bb35ff84eb71c69210dbc5f11e43b",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"06\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/07_3585e735da81_08ca585ab4dbfaa6.nc",
+      "processed_checksum": "1ce0f92981b7f162e0e71d7b46efb04ce7ff413b9ca998d0e1c6998329442e0e",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/07/co_2021-07_3585e735da81.grib",
+      "checksum": "44000edb2eed9200de41809be85a281aa33cbc2972565c2568bd1b0dafb1864c",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"07\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/08_0b6a591c3e2b_f17191f66f58531e.nc",
+      "processed_checksum": "2d97c379aa841febc77c02cee78120db92fcb6b12e6a605ef52c498d9fb69709",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/08/co_2021-08_0b6a591c3e2b.grib",
+      "checksum": "ddb17685ebd50ce5e91153ad6d8ed595fcb22dc3757df53e9310cd30d880f72c",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"08\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/09_f590f25fec6c_d5f813fad04cc618.nc",
+      "processed_checksum": "7a0b8d95864a0a90c61ee253e6544fa47317ac48faa1bbf8a5d59a582ad2e03e",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/09/co_2021-09_f590f25fec6c.grib",
+      "checksum": "4f7caa2e301f855303b7d2476c957ae42e04fbbae0fdb835a518a65256a8c4a9",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"09\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/10_43bdc6a46344_c11b8280fca29b58.nc",
+      "processed_checksum": "5ebf64c78e2898648d8c6a85f917a72ba988d682b2d62e8e3018f82a9f9ffe73",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/10/co_2021-10_43bdc6a46344.grib",
+      "checksum": "b2af4792ad70dfaa511ad80ed39ab181bf008d17087a5e029f1a8482c7e0cf7e",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"10\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/11_bc7a4b0107a4_80f05f8c3894d4b0.nc",
+      "processed_checksum": "7e08c27615f9b278ba6b8dadd6ec4b39a85f28b0cf8c5d3ff1c29989eb284fc4",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/11/co_2021-11_bc7a4b0107a4.grib",
+      "checksum": "f8c259250918a96b571e4b0799facdf344f45b42f5d10eb704b154a0d221e4b9",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"11\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2021/12_101ddedee1d9_bb20b83e0339863d.nc",
+      "processed_checksum": "a5d9069b321726a390bb3f0574e83eaeed49619e2bb2b09c48279285671e4e8f",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2021/12/co_2021-12_101ddedee1d9.grib",
+      "checksum": "4a561151c5fe4052b35c53da5b1de00ac140bf994a7990c218abf9f481aad0d5",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"12\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2021\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/01_1aef4447bf26_6b822a9b023c26d2.nc",
+      "processed_checksum": "b1d31e8f82d642daf9ce8ef378829bab12607cd88514b212e6aedac3375afd50",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/01/co_2022-01_1aef4447bf26.grib",
+      "checksum": "3d3a8267b45a940ae0c63b258a8c997a610716b7431f92f5772444d8d883115e",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"01\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/02_2cbe147e87ce_ec43ccd273f5a277.nc",
+      "processed_checksum": "58d18dd9de0393b3b65f68ea098059156cee2ef3aee7de923c349dd297043c51",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/02/co_2022-02_2cbe147e87ce.grib",
+      "checksum": "756f477daf2f0c6652af8036a8a3afb013cbfae478b411901cc5d6e7207d1a59",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"02\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/03_fab95e0b4ca1_7adb3c0dc0b37c04.nc",
+      "processed_checksum": "a775eb0bc71ba67600c9bba74dc0185aa062c3a689f42c358c0f4dcee3350f8d",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/03/co_2022-03_fab95e0b4ca1.grib",
+      "checksum": "ba2420eb38b36bde82a84697471b1158f8a673f7410effdb0e8e827abd63c92a",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"03\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/04_10f76696ce28_5350925ca1549b27.nc",
+      "processed_checksum": "0d2194ef75e38748b9a4ea10520da4745cf9dab117da68e57445d0a6609ca6dc",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/04/co_2022-04_10f76696ce28.grib",
+      "checksum": "65d29388f60f996428c90ba94f77783fe35253a91e4deb046feb029bade7c29f",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"04\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/05_3a13d3e00c96_4d243ea4317aaebd.nc",
+      "processed_checksum": "27c5ac616771693ad750e142facfce43f870cb1caa10539aa6f1770f5a785121",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/05/co_2022-05_3a13d3e00c96.grib",
+      "checksum": "60fc2bd0574ab54ca63dbc81d44dbe194b478cf74985d170fa3ee993490a0256",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"05\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/06_73f0eb8c9889_0726612b55f29f32.nc",
+      "processed_checksum": "1e5ce934c9843552ca1682253cf5b8cdd41068eab567a393ea9c3cfa78e7f0f0",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/06/co_2022-06_73f0eb8c9889.grib",
+      "checksum": "ad6fe276d731bf92632f51abc80b7a672ccb92ef68a238b155500d1dc865c7ea",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"06\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/07_725bb4e58cf9_2f69e544569f5651.nc",
+      "processed_checksum": "a1be5da7b45d3ee494af0e8826e1688c38239f95703d096004a2dd3a1c9e2e58",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/07/co_2022-07_725bb4e58cf9.grib",
+      "checksum": "d8b5ae9191bcb0b06b97453ea12d3f3118b4d439f5ff40a218ee62f2559767ba",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"07\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/08_1be260ba5125_11ec2921c2de7310.nc",
+      "processed_checksum": "82a0ace3f51c601f505647e64097df8aadf96e5a67669447aaea274ef9299a44",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/08/co_2022-08_1be260ba5125.grib",
+      "checksum": "747450f67c1825f9397d5b6df2240ff084c60a3fff989818afac1f9142ccac23",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"08\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/09_14c6523383ad_fd1f9b27e417db6d.nc",
+      "processed_checksum": "7fbe77dbcc837091234d4da00021aa182ebfb1db57db82a18fcf6b590cb44c44",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/09/co_2022-09_14c6523383ad.grib",
+      "checksum": "c69d3b806f51b7f795b4bd54e8eeb4053f58faa76556ce1a50aa771913caf464",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"09\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/10_1b3e2a446b23_94fc6e7073948cb8.nc",
+      "processed_checksum": "449981e58ed03b14450ce36a3a8c082d49f7947d38be78bdb1a27408331b1894",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/10/co_2022-10_1b3e2a446b23.grib",
+      "checksum": "9324902ecbe1ab1c31db62ac6f2060d8bcfe91c46ab8af2f9a0f6e94b0fc45c8",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"10\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/11_30bba03e81dd_1168368fdef94f67.nc",
+      "processed_checksum": "d80cbe4c4eff1bfd4130c7027fd9a065c5bd1e0d6934d4480b16c2b14e17bc9e",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/11/co_2022-11_30bba03e81dd.grib",
+      "checksum": "e041aa940168461b2e818d9858fa27dcce8bf1c48f76516f7d084cde0c57846a",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"11\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2022/12_abdc3f0b9f09_61f9c6106894cd4e.nc",
+      "processed_checksum": "d5df4c6ebbf6eea3269be80d0fda1212a98d981ffa01a7c5aa42d0b50f856b78",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2022/12/co_2022-12_abdc3f0b9f09.grib",
+      "checksum": "e6c17e231d128ce619f76401587f764a1e039613f322d2446d742924ca0658a7",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"12\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2022\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/01_d3cf5dba2ef3_853c9ad84c6d7df4.nc",
+      "processed_checksum": "c26682beefb9a1afadb4e701b083c38fd4ace8a634a810d47074e7362a73280f",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/01/co_2023-01_d3cf5dba2ef3.grib",
+      "checksum": "134def7abbe6ab28619c6fa4d0fe851987d9829dd2fb76475a82ba9a19d27e98",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"01\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/02_5bcdff8aad80_3f3f05444995364f.nc",
+      "processed_checksum": "68f699c76001221a7f6f0ab81420769042b9820d18b83810fc17289f1071d83a",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/02/co_2023-02_5bcdff8aad80.grib",
+      "checksum": "698ef2180c185ffb6483a669ddde555d5303ba0d65826caceae3e7fd052b7238",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"02\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/03_d43910be356b_5ff4c55bd9e173c4.nc",
+      "processed_checksum": "6369e0dbcdb50f9a6ba7818cfef771ef294022c15c96d3e5195b50db10640bf1",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/03/co_2023-03_d43910be356b.grib",
+      "checksum": "1f22471eb0674a08d567a9dbe315c53e28481e0d458a731eb65c8d0fa4dff375",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"03\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/04_75c21c630bd2_a94d95988fb5f11a.nc",
+      "processed_checksum": "a44a600481c74006103a16973ac5266a8a78ae22c5abc2c9bd8f78878dc975d5",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/04/co_2023-04_75c21c630bd2.grib",
+      "checksum": "94ca59c25a87fdd6da2aaa1d226009634ca35569e1188e7e70735fd322156de2",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"04\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/05_f7d997dfea27_2992af8b1b4ef305.nc",
+      "processed_checksum": "2f255a16e890d885b1da3dca78fc94dc88eb37388f76b2f22de0d1acc0c25e34",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/05/co_2023-05_f7d997dfea27.grib",
+      "checksum": "e874d6155dfa62e70ef6c04ea3d89ec33c7bc0ac4dc959b977d3ff5095ac75b0",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"05\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/06_58be64d29e08_ca831bc73812f021.nc",
+      "processed_checksum": "33abf3f96fc5801f1a231a7642d20ef667fbe3d1de7972335dcbeaf9ece1d200",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/06/co_2023-06_58be64d29e08.grib",
+      "checksum": "bf090bd9fae3b9e42e0157583fa6fe98811d04983142f7b8cec45f3c3dfe4c59",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"06\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/07_c97764275c04_4f56d3d25fddbdd2.nc",
+      "processed_checksum": "5f08d8abc7261e0425f68b7656fc491bd63489768ef9146ee0846e743cc72244",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/07/co_2023-07_c97764275c04.grib",
+      "checksum": "078a91210b622cc2604b70763fe40893c152e1f492e993e9c254e1c83f44098d",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"07\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/08_015a68b4fe46_3e4b8598734a1a8e.nc",
+      "processed_checksum": "a03fe503dd41beb3c85e0318cbe1b18b482d8dec6c03f32e5ff6d0343df7a5d4",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/08/co_2023-08_015a68b4fe46.grib",
+      "checksum": "cf4d9e2c620e5968ad7a7a123d22a840bac5d9f5da857e5f1332da70627b447b",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"08\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/09_21d2468ffeeb_69701d7be9dc4e82.nc",
+      "processed_checksum": "1f235cf6b46123a7359736aede6b1b9b1e627f666b1e4720f8901bab367816bb",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/09/co_2023-09_21d2468ffeeb.grib",
+      "checksum": "c1a7081bfe377727e66133e588decf6afe2f70e9cfcc43d6a201b28ac9fa6a4e",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"09\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/10_2a3915196998_a89ecf426796f52a.nc",
+      "processed_checksum": "6ebffeaabcdce466009935514c475371de3248bfc05b805703670f2acdf03b77",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/10/co_2023-10_2a3915196998.grib",
+      "checksum": "8f074c2069bb8af9c5cf94292bbb24c2b56795037490763fb730f389be7bdafc",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"10\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/11_cc8206419ca1_ddb5cdcedda5773b.nc",
+      "processed_checksum": "0730c8a64fe996466e16bd3476e46bb42211bf9e07e50c5d2510029704e5fff2",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/11/co_2023-11_cc8206419ca1.grib",
+      "checksum": "999e612b41b52bd65f8062974f9e3818283b465a3069e601e11edcca9795c89b",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"11\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2023/12_31bfa9a58c5c_ef32f6aac411041d.nc",
+      "processed_checksum": "ef33214f3104fe464b3fae2421ea368a6ee9dbb778855217fd8269f307b8e492",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2023/12/co_2023-12_31bfa9a58c5c.grib",
+      "checksum": "fa5cb4d170f9dc3c5f710b0d954479e1f864f179150f90c90e22fb33abdbf446",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"12\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2023\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/01_9308cfefd20c_51caaafbbacff980.nc",
+      "processed_checksum": "d6ec68ed7cd0bf8524a4f3109682406336d76606edd0eea6c475209dc40de084",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/01/co_2024-01_9308cfefd20c.grib",
+      "checksum": "152805306b3a67d8f68e66ce92317d482eac370f9c1c97e32d5408c1c7868e88",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"01\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/02_8656dfc00b4f_b5048bfbe6513e65.nc",
+      "processed_checksum": "2995449c9fca58520d4b6d666ae0268c33862674a78ef06e6ff91f419d49210c",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/02/co_2024-02_8656dfc00b4f.grib",
+      "checksum": "e525c01c429ad29d70fdc767991b3971480e4c2e610b1e48d47bd9fa574b6e3e",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"02\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/03_199119ed942e_62040cbcb31e2e4e.nc",
+      "processed_checksum": "653077c724f507eb4eebba427932b5e3d58bc1ea761807d9e0ac3503dd9bc0de",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/03/co_2024-03_199119ed942e.grib",
+      "checksum": "76c32c0f9bde0c122d5b7fd9c59f187a1b9ed094b17614e044ad18d8a9a3b52a",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"03\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/04_d6aa1e9c837f_4a43a5ecb5f18043.nc",
+      "processed_checksum": "b667be2e18412d0778da4c01a400be04200102aca4aee9156b374a9a109303c7",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/04/co_2024-04_d6aa1e9c837f.grib",
+      "checksum": "6972ae2563b6501a552cfb45b17e8c5777f4ac04ec07c8ee71981fbf541444ce",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"04\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/05_18022f8eb541_24f6f065bf970556.nc",
+      "processed_checksum": "4e286810e491147dd1ad49a239d4cb92e9c800dc919383aee549a49f1545037b",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/05/co_2024-05_18022f8eb541.grib",
+      "checksum": "351f45fc89b425ce01394c5028e830940d5b938c933b2283447d219204840524",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"05\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/06_34d928eff234_418a46af1c058cb0.nc",
+      "processed_checksum": "f5ff13ddc52f50ff1d67bc49afb45a9ade594b06db3fa2ee94ee4cb7185a7054",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/06/co_2024-06_34d928eff234.grib",
+      "checksum": "15cbc879574548adaa4906a48e4bdf072b89f89a4fb4c86bdb72ff32168a4653",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"06\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/07_67d55626eafb_ed5a461e4f3e9ed4.nc",
+      "processed_checksum": "463b546a6f4be3df708bb04426ea36d20f104b9102b39278204f0ac8d73b0c5a",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/07/co_2024-07_67d55626eafb.grib",
+      "checksum": "f28bc046eccca49447ab4546ec28ed4c88e62bc1ffa884ee8819be7fbcb65211",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"07\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/08_e7115709251c_dd792d90da03e687.nc",
+      "processed_checksum": "f6233c4817885bd29df30de0faa4a19d3a5172bf9a3ee868e5c1a1ec450af8d2",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/08/co_2024-08_e7115709251c.grib",
+      "checksum": "cd6aa58adf5a2ad112111c0dfbe104e34ada6e6c8abeb609dd93f14ca801ab74",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"08\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/09_1112b561aa11_5ccffa267e176508.nc",
+      "processed_checksum": "567f9560adaa8cfe1bc481aba3f0f1b71f6a040ecd45222f6369ff269b724a2b",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/09/co_2024-09_1112b561aa11.grib",
+      "checksum": "81061dc48a37211449ac37346d457396197988df3d46bdfe4a523f3450c15329",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"09\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/10_fe506b0e70ed_a6f8cca47100aa31.nc",
+      "processed_checksum": "60f35f7a020202a33c4a023df65c1ecd6bce2bc4bd0f592d33ec49e4cc1be181",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/10/co_2024-10_fe506b0e70ed.grib",
+      "checksum": "3d3225b7292ac48d92099d889c2c97913c1a5799048e7c65442420ee0f62f996",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"10\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/11_2d5521d46f71_613e77f5ba949139.nc",
+      "processed_checksum": "b1fa82f6919bcb5e99fc66d30676b13ae8d99bcaecc5214f4390737424ee4a7c",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/11/co_2024-11_2d5521d46f71.grib",
+      "checksum": "edc787fad63557ab71ae271612a4aa115c15e3fe1b87a489ff3a76c18a3ab422",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"11\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2024/12_fdc83be4ce61_d29577f62e0cd28e.nc",
+      "processed_checksum": "bfcf225a7ead5c7090100b6a04648b0d63d260d92e19f6a3ba43b402b9018510",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2024/12/co_2024-12_fdc83be4ce61.grib",
+      "checksum": "9e33fdbfc9f011cc5ef8fb8a8d18e39e6d2b9b3ebbfde89c8067885a04717593",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"12\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2024\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/01_ad5db9c3ead1_5315ed6d43d3cc6b.nc",
+      "processed_checksum": "0f38fda04c49b79ee9126b9ba1439544abe89aac7c84fbd8b33b79cd77a6d931",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/01/co_2025-01_ad5db9c3ead1.grib",
+      "checksum": "c84f3df542e96575cdf839b132db667114a9d1cbf3dccd9e84898b8efe9e5912",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"01\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/02_ec3637e27396_840324796e9a6c6c.nc",
+      "processed_checksum": "6948c1dd333bbdfc70cf4a9e15f80badfd0794e50852148663ca0bf0fbe23e79",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/02/co_2025-02_ec3637e27396.grib",
+      "checksum": "650a1776cdca2a3f2b2fa9d914b29eda160350ffac904878d91797fa16133993",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"02\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/03_f70da6d3e87b_c24f9112037f20c3.nc",
+      "processed_checksum": "168cddf6e9795c37c937f4310fac73d70cde04cbea27b3cf1f7ea1b83c482554",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/03/co_2025-03_f70da6d3e87b.grib",
+      "checksum": "79973d9c7628f33ee2e7cee20f133c939a3003ff3fd820fe493781ce4ba5585c",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"03\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/04_450c61ecc931_02174f0eac15255a.nc",
+      "processed_checksum": "2550b122dbf6676a38f60693f796fc21d3acdbcbb390fc01706923b1f9e7cd3f",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/04/co_2025-04_450c61ecc931.grib",
+      "checksum": "e0aedc80cef60d2da53585916356c54850ae581415e321e66220a7d74c5a050b",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"04\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/05_343f45f74e42_b251cc457e0ce741.nc",
+      "processed_checksum": "a9828ca953ab1326829ab7f9f58937476e5480e7a8a259205d7d7b26fe0aedac",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/05/co_2025-05_343f45f74e42.grib",
+      "checksum": "79087a631ff27c597289efc6cc2a657058cc08c501161fa86d7accea1c5ed9bd",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"05\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/06_b1ed5d76cb24_a34ed1f7acf7a510.nc",
+      "processed_checksum": "ed959ffef8b85a39fcf49e93c337f1699a7df2da6302739bdefd693c55d4aae6",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/06/co_2025-06_b1ed5d76cb24.grib",
+      "checksum": "2050880ee05a4e43db29bf14b185eb3b6faa8ddcbe98d03908eb9af17402e1b2",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"06\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/07_3d2f7fbdb24d_c74efedfefd6fd1f.nc",
+      "processed_checksum": "1efc029b47fd26f58fc683690878fde5d7b270b24f841ca4894932671929ca14",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/07/co_2025-07_3d2f7fbdb24d.grib",
+      "checksum": "aef16089aa7adc724806fa16c990a224e35ed1067eb5264350f5f3b9b488cd6e",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"07\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/08_60384b937e0e_704b0ebd37db18ac.nc",
+      "processed_checksum": "8f221bcc42f26ecaa03d2922e61aeb4c1ec0b2e9c0468cce649a0217b63ab2c4",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/08/co_2025-08_60384b937e0e.grib",
+      "checksum": "080215b338592bb1849875e291465cfe273993d43bcf0db20b1a9e05b8f653ec",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"08\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/09_651adc3dd7d7_ec50fde488044c50.nc",
+      "processed_checksum": "2e1214532229ce07b72e439ae843af27c41a534463f4ccb6e9e7b0ab4f3ab87a",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/09/co_2025-09_651adc3dd7d7.grib",
+      "checksum": "2735b2b7874862d0ca7fcf915d32a9f01a41a2c5a3bfb615757d6cae9c1d63fa",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"09\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/10_ba7030dea47e_c107bd8a438246c6.nc",
+      "processed_checksum": "6f1c22376e86b885220ec28509f63c85464d279c983da4c7eb98b140d9e332e4",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/10/co_2025-10_ba7030dea47e.grib",
+      "checksum": "9e9c902248b7bd5d0c02d680fc7feb17bade8b0a67b376cbc97f26507f9fe1c4",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"10\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/11_252f3d21b83d_58e5c6aeb3c8b540.nc",
+      "processed_checksum": "1a99b9154eb1f7e60c51377f07566a1e7eae7535ad20ae0717d688e217af4f30",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/11/co_2025-11_252f3d21b83d.grib",
+      "checksum": "fb6d2815e10120f3115488ef3ba5c14083d0d32e7997b8a30bd89ee5d35871b3",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"11\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    },
+    {
+      "processed_path": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/processed/eac4/monthly/co/2025/12_fe1aaba500c2_21e52bea55cda1c5.nc",
+      "processed_checksum": "69fe5c3d64dd329c7ac340479fcb6f44908bcd0a0b1902a7074e6143fb05b74e",
+      "filepath": "/home/paulo/Documentos/meus_codigos/cams/cams-global-air-quality/data/raw/eac4/monthly/co/2025/12/co_2025-12_fe1aaba500c2.grib",
+      "checksum": "1191fe620b0a693ee929adccf0c6b6dbccab00036c96519cd751b031776b39cb",
+      "api_request": "{\"data_format\": \"grib\", \"model_level\": [\"60\"], \"month\": [\"12\"], \"product_type\": [\"monthly_mean\"], \"time\": [\"00:00\"], \"variable\": [\"carbon_monoxide\"], \"year\": [\"2025\"]}"
+    }
+  ]
+}

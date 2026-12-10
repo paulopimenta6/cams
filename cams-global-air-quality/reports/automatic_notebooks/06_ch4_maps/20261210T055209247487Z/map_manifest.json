@@ -1,0 +1,1378 @@
+{
+  "maps": [
+    {
+      "file": "day_2025-12-31.png",
+      "family": "day",
+      "period": "2025-12-31",
+      "vmin": 1827.374267578125,
+      "vmax": 2047.3161206054683,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-01.png",
+      "family": "monthly",
+      "period": "2020-01",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-02.png",
+      "family": "monthly",
+      "period": "2020-02",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-03.png",
+      "family": "monthly",
+      "period": "2020-03",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-04.png",
+      "family": "monthly",
+      "period": "2020-04",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-05.png",
+      "family": "monthly",
+      "period": "2020-05",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-06.png",
+      "family": "monthly",
+      "period": "2020-06",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-07.png",
+      "family": "monthly",
+      "period": "2020-07",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-08.png",
+      "family": "monthly",
+      "period": "2020-08",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-09.png",
+      "family": "monthly",
+      "period": "2020-09",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-10.png",
+      "family": "monthly",
+      "period": "2020-10",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-11.png",
+      "family": "monthly",
+      "period": "2020-11",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2020-12.png",
+      "family": "monthly",
+      "period": "2020-12",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-01.png",
+      "family": "monthly",
+      "period": "2021-01",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-02.png",
+      "family": "monthly",
+      "period": "2021-02",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-03.png",
+      "family": "monthly",
+      "period": "2021-03",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-04.png",
+      "family": "monthly",
+      "period": "2021-04",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-05.png",
+      "family": "monthly",
+      "period": "2021-05",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-06.png",
+      "family": "monthly",
+      "period": "2021-06",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-07.png",
+      "family": "monthly",
+      "period": "2021-07",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-08.png",
+      "family": "monthly",
+      "period": "2021-08",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-09.png",
+      "family": "monthly",
+      "period": "2021-09",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-10.png",
+      "family": "monthly",
+      "period": "2021-10",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-11.png",
+      "family": "monthly",
+      "period": "2021-11",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2021-12.png",
+      "family": "monthly",
+      "period": "2021-12",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-01.png",
+      "family": "monthly",
+      "period": "2022-01",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-02.png",
+      "family": "monthly",
+      "period": "2022-02",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-03.png",
+      "family": "monthly",
+      "period": "2022-03",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-04.png",
+      "family": "monthly",
+      "period": "2022-04",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-05.png",
+      "family": "monthly",
+      "period": "2022-05",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-06.png",
+      "family": "monthly",
+      "period": "2022-06",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-07.png",
+      "family": "monthly",
+      "period": "2022-07",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-08.png",
+      "family": "monthly",
+      "period": "2022-08",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-09.png",
+      "family": "monthly",
+      "period": "2022-09",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-10.png",
+      "family": "monthly",
+      "period": "2022-10",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-11.png",
+      "family": "monthly",
+      "period": "2022-11",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2022-12.png",
+      "family": "monthly",
+      "period": "2022-12",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-01.png",
+      "family": "monthly",
+      "period": "2023-01",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-02.png",
+      "family": "monthly",
+      "period": "2023-02",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-03.png",
+      "family": "monthly",
+      "period": "2023-03",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-04.png",
+      "family": "monthly",
+      "period": "2023-04",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-05.png",
+      "family": "monthly",
+      "period": "2023-05",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-06.png",
+      "family": "monthly",
+      "period": "2023-06",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-07.png",
+      "family": "monthly",
+      "period": "2023-07",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-08.png",
+      "family": "monthly",
+      "period": "2023-08",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-09.png",
+      "family": "monthly",
+      "period": "2023-09",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-10.png",
+      "family": "monthly",
+      "period": "2023-10",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-11.png",
+      "family": "monthly",
+      "period": "2023-11",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2023-12.png",
+      "family": "monthly",
+      "period": "2023-12",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-01.png",
+      "family": "monthly",
+      "period": "2024-01",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-02.png",
+      "family": "monthly",
+      "period": "2024-02",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-03.png",
+      "family": "monthly",
+      "period": "2024-03",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-04.png",
+      "family": "monthly",
+      "period": "2024-04",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-05.png",
+      "family": "monthly",
+      "period": "2024-05",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-06.png",
+      "family": "monthly",
+      "period": "2024-06",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-07.png",
+      "family": "monthly",
+      "period": "2024-07",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-08.png",
+      "family": "monthly",
+      "period": "2024-08",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-09.png",
+      "family": "monthly",
+      "period": "2024-09",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-10.png",
+      "family": "monthly",
+      "period": "2024-10",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-11.png",
+      "family": "monthly",
+      "period": "2024-11",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2024-12.png",
+      "family": "monthly",
+      "period": "2024-12",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-01.png",
+      "family": "monthly",
+      "period": "2025-01",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-02.png",
+      "family": "monthly",
+      "period": "2025-02",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-03.png",
+      "family": "monthly",
+      "period": "2025-03",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-04.png",
+      "family": "monthly",
+      "period": "2025-04",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-05.png",
+      "family": "monthly",
+      "period": "2025-05",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-06.png",
+      "family": "monthly",
+      "period": "2025-06",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-07.png",
+      "family": "monthly",
+      "period": "2025-07",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-08.png",
+      "family": "monthly",
+      "period": "2025-08",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-09.png",
+      "family": "monthly",
+      "period": "2025-09",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-10.png",
+      "family": "monthly",
+      "period": "2025-10",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-11.png",
+      "family": "monthly",
+      "period": "2025-11",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "month_2025-12.png",
+      "family": "monthly",
+      "period": "2025-12",
+      "vmin": 1804.5223388671875,
+      "vmax": 2025.9367724609374,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "annual_2020.png",
+      "family": "annual",
+      "period": "2020",
+      "vmin": 1815.1617431640625,
+      "vmax": 2013.2984765625001,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "annual_2021.png",
+      "family": "annual",
+      "period": "2021",
+      "vmin": 1815.1617431640625,
+      "vmax": 2013.2984765625001,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "annual_2022.png",
+      "family": "annual",
+      "period": "2022",
+      "vmin": 1815.1617431640625,
+      "vmax": 2013.2984765625001,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "annual_2023.png",
+      "family": "annual",
+      "period": "2023",
+      "vmin": 1815.1617431640625,
+      "vmax": 2013.2984765625001,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "annual_2024.png",
+      "family": "annual",
+      "period": "2024",
+      "vmin": 1815.1617431640625,
+      "vmax": 2013.2984765625001,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "annual_2025.png",
+      "family": "annual",
+      "period": "2025",
+      "vmin": 1815.1617431640625,
+      "vmax": 2013.2984765625001,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "period_2020-01_2025-12.png",
+      "family": "period",
+      "period": "2020-01_2025-12",
+      "vmin": 1831.8463037109375,
+      "vmax": 2009.4824926757813,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_01.png",
+      "family": "climatology",
+      "period": "calendar month 01",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_02.png",
+      "family": "climatology",
+      "period": "calendar month 02",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_03.png",
+      "family": "climatology",
+      "period": "calendar month 03",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_04.png",
+      "family": "climatology",
+      "period": "calendar month 04",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_05.png",
+      "family": "climatology",
+      "period": "calendar month 05",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_06.png",
+      "family": "climatology",
+      "period": "calendar month 06",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_07.png",
+      "family": "climatology",
+      "period": "calendar month 07",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_08.png",
+      "family": "climatology",
+      "period": "calendar month 08",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_09.png",
+      "family": "climatology",
+      "period": "calendar month 09",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_10.png",
+      "family": "climatology",
+      "period": "calendar month 10",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_11.png",
+      "family": "climatology",
+      "period": "calendar month 11",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "climatology_12.png",
+      "family": "climatology",
+      "period": "calendar month 12",
+      "vmin": 1816.5600561523438,
+      "vmax": 2022.3648950195313,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-01.png",
+      "family": "anomaly",
+      "period": "2020-01",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-02.png",
+      "family": "anomaly",
+      "period": "2020-02",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-03.png",
+      "family": "anomaly",
+      "period": "2020-03",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-04.png",
+      "family": "anomaly",
+      "period": "2020-04",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-05.png",
+      "family": "anomaly",
+      "period": "2020-05",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-06.png",
+      "family": "anomaly",
+      "period": "2020-06",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-07.png",
+      "family": "anomaly",
+      "period": "2020-07",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-08.png",
+      "family": "anomaly",
+      "period": "2020-08",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-09.png",
+      "family": "anomaly",
+      "period": "2020-09",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-10.png",
+      "family": "anomaly",
+      "period": "2020-10",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-11.png",
+      "family": "anomaly",
+      "period": "2020-11",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2020-12.png",
+      "family": "anomaly",
+      "period": "2020-12",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-01.png",
+      "family": "anomaly",
+      "period": "2021-01",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-02.png",
+      "family": "anomaly",
+      "period": "2021-02",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-03.png",
+      "family": "anomaly",
+      "period": "2021-03",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-04.png",
+      "family": "anomaly",
+      "period": "2021-04",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-05.png",
+      "family": "anomaly",
+      "period": "2021-05",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-06.png",
+      "family": "anomaly",
+      "period": "2021-06",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-07.png",
+      "family": "anomaly",
+      "period": "2021-07",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-08.png",
+      "family": "anomaly",
+      "period": "2021-08",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-09.png",
+      "family": "anomaly",
+      "period": "2021-09",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-10.png",
+      "family": "anomaly",
+      "period": "2021-10",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-11.png",
+      "family": "anomaly",
+      "period": "2021-11",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2021-12.png",
+      "family": "anomaly",
+      "period": "2021-12",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-01.png",
+      "family": "anomaly",
+      "period": "2022-01",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-02.png",
+      "family": "anomaly",
+      "period": "2022-02",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-03.png",
+      "family": "anomaly",
+      "period": "2022-03",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-04.png",
+      "family": "anomaly",
+      "period": "2022-04",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-05.png",
+      "family": "anomaly",
+      "period": "2022-05",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-06.png",
+      "family": "anomaly",
+      "period": "2022-06",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-07.png",
+      "family": "anomaly",
+      "period": "2022-07",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-08.png",
+      "family": "anomaly",
+      "period": "2022-08",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-09.png",
+      "family": "anomaly",
+      "period": "2022-09",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-10.png",
+      "family": "anomaly",
+      "period": "2022-10",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-11.png",
+      "family": "anomaly",
+      "period": "2022-11",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2022-12.png",
+      "family": "anomaly",
+      "period": "2022-12",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-01.png",
+      "family": "anomaly",
+      "period": "2023-01",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-02.png",
+      "family": "anomaly",
+      "period": "2023-02",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-03.png",
+      "family": "anomaly",
+      "period": "2023-03",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-04.png",
+      "family": "anomaly",
+      "period": "2023-04",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-05.png",
+      "family": "anomaly",
+      "period": "2023-05",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-06.png",
+      "family": "anomaly",
+      "period": "2023-06",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-07.png",
+      "family": "anomaly",
+      "period": "2023-07",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-08.png",
+      "family": "anomaly",
+      "period": "2023-08",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-09.png",
+      "family": "anomaly",
+      "period": "2023-09",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-10.png",
+      "family": "anomaly",
+      "period": "2023-10",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-11.png",
+      "family": "anomaly",
+      "period": "2023-11",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2023-12.png",
+      "family": "anomaly",
+      "period": "2023-12",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-01.png",
+      "family": "anomaly",
+      "period": "2024-01",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-02.png",
+      "family": "anomaly",
+      "period": "2024-02",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-03.png",
+      "family": "anomaly",
+      "period": "2024-03",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-04.png",
+      "family": "anomaly",
+      "period": "2024-04",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-05.png",
+      "family": "anomaly",
+      "period": "2024-05",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-06.png",
+      "family": "anomaly",
+      "period": "2024-06",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-07.png",
+      "family": "anomaly",
+      "period": "2024-07",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-08.png",
+      "family": "anomaly",
+      "period": "2024-08",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-09.png",
+      "family": "anomaly",
+      "period": "2024-09",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-10.png",
+      "family": "anomaly",
+      "period": "2024-10",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-11.png",
+      "family": "anomaly",
+      "period": "2024-11",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2024-12.png",
+      "family": "anomaly",
+      "period": "2024-12",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-01.png",
+      "family": "anomaly",
+      "period": "2025-01",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-02.png",
+      "family": "anomaly",
+      "period": "2025-02",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-03.png",
+      "family": "anomaly",
+      "period": "2025-03",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-04.png",
+      "family": "anomaly",
+      "period": "2025-04",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-05.png",
+      "family": "anomaly",
+      "period": "2025-05",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-06.png",
+      "family": "anomaly",
+      "period": "2025-06",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-07.png",
+      "family": "anomaly",
+      "period": "2025-07",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-08.png",
+      "family": "anomaly",
+      "period": "2025-08",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-09.png",
+      "family": "anomaly",
+      "period": "2025-09",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-10.png",
+      "family": "anomaly",
+      "period": "2025-10",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-11.png",
+      "family": "anomaly",
+      "period": "2025-11",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_month_2025-12.png",
+      "family": "anomaly",
+      "period": "2025-12",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_annual_2020.png",
+      "family": "anomaly",
+      "period": "2020",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_annual_2021.png",
+      "family": "anomaly",
+      "period": "2021",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_annual_2022.png",
+      "family": "anomaly",
+      "period": "2022",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_annual_2023.png",
+      "family": "anomaly",
+      "period": "2023",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_annual_2024.png",
+      "family": "anomaly",
+      "period": "2024",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "anomaly_annual_2025.png",
+      "family": "anomaly",
+      "period": "2025",
+      "vmin": -23.486328125,
+      "vmax": 23.486328125,
+      "scale_method": "shared p2/p98"
+    },
+    {
+      "file": "std_period_2020-01_2025-12.png",
+      "family": "std",
+      "period": "2020-01_2025-12",
+      "vmin": 14.051109447479249,
+      "vmax": 67.2693516540527,
+      "scale_method": "shared p2/p98"
+    }
+  ],
+  "skipped": [],
+  "coverage": {
+    "days_available": 2192,
+    "days_expected": 2192,
+    "missing_days": []
+  }
+}
