@@ -1,0 +1,188 @@
+[
+  {
+    "first_observed": "2020-01-01",
+    "last_observed": "2025-12-01",
+    "months_observed": 72,
+    "months_usable": 72,
+    "months_expected_between_endpoints": 72,
+    "missing_months": [],
+    "invalid_months": [],
+    "complete_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "reference_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "units": "kg kg-1",
+    "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+    "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+    "reference_policy": "All available complete calendar years; may be nonconsecutive",
+    "climatology_status": "empirical_multiyear_reference",
+    "variable": "co"
+  },
+  {
+    "first_observed": "2020-01-01",
+    "last_observed": "2025-12-01",
+    "months_observed": 72,
+    "months_usable": 72,
+    "months_expected_between_endpoints": 72,
+    "missing_months": [],
+    "invalid_months": [],
+    "complete_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "reference_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "units": "kg kg-1",
+    "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+    "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+    "reference_policy": "All available complete calendar years; may be nonconsecutive",
+    "climatology_status": "empirical_multiyear_reference",
+    "variable": "no2"
+  },
+  {
+    "first_observed": "2020-01-01",
+    "last_observed": "2025-12-01",
+    "months_observed": 72,
+    "months_usable": 72,
+    "months_expected_between_endpoints": 72,
+    "missing_months": [],
+    "invalid_months": [],
+    "complete_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "reference_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "units": "kg kg-1",
+    "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+    "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+    "reference_policy": "All available complete calendar years; may be nonconsecutive",
+    "climatology_status": "empirical_multiyear_reference",
+    "variable": "o3"
+  },
+  {
+    "first_observed": "2020-01-01",
+    "last_observed": "2025-12-01",
+    "months_observed": 72,
+    "months_usable": 72,
+    "months_expected_between_endpoints": 72,
+    "missing_months": [],
+    "invalid_months": [],
+    "complete_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "reference_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "units": "ug m-3",
+    "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+    "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+    "reference_policy": "All available complete calendar years; may be nonconsecutive",
+    "climatology_status": "empirical_multiyear_reference",
+    "variable": "pm10"
+  },
+  {
+    "first_observed": "2020-01-01",
+    "last_observed": "2025-12-01",
+    "months_observed": 72,
+    "months_usable": 72,
+    "months_expected_between_endpoints": 72,
+    "missing_months": [],
+    "invalid_months": [],
+    "complete_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "reference_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "units": "ug m-3",
+    "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+    "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+    "reference_policy": "All available complete calendar years; may be nonconsecutive",
+    "climatology_status": "empirical_multiyear_reference",
+    "variable": "pm25"
+  },
+  {
+    "first_observed": "2020-01-01",
+    "last_observed": "2025-12-01",
+    "months_observed": 72,
+    "months_usable": 72,
+    "months_expected_between_endpoints": 72,
+    "missing_months": [],
+    "invalid_months": [],
+    "complete_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "reference_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "units": "kg kg-1",
+    "helper_sha256": "83931389cbb280b43ba7bcc152f483a36c403e98dcc0bcb32e51ba3ade1b790f",
+    "qc_policy": "All grid cells finite in each included month; no spatial imputation",
+    "reference_policy": "All available complete calendar years; may be nonconsecutive",
+    "climatology_status": "empirical_multiyear_reference",
+    "variable": "so2"
+  }
+]

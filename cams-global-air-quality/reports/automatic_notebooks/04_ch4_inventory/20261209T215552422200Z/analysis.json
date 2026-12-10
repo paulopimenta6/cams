@@ -1,0 +1,10 @@
+{
+  "complete_months": [],
+  "complete_years": [],
+  "missing_months": [],
+  "incomplete_months": [],
+  "months_needed_for_annual": {},
+  "source": "GHG_INVERSION",
+  "release": "v25r1",
+  "files": []
+}
